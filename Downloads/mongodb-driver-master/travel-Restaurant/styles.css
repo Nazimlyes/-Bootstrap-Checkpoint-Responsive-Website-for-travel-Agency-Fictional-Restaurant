@@ -1,0 +1,29 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.hero {
+    height: 450px;
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1600");
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero h1 {
+    font-size: 45px;
+}
+
+.card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+footer a {
+    font-size: 20px;
+    text-decoration: none;
+}
